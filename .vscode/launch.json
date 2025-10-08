@@ -1,0 +1,273 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "AplikasiToko",
+            "request": "launch",
+            "mainClass": "AplikasiToko",
+            "projectName": "asset_c70538c4"
+        },
+        {
+            "type": "java",
+            "name": "testing",
+            "request": "launch",
+            "mainClass": "testing",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "AritmatikaDemo",
+            "request": "launch",
+            "mainClass": "AritmatikaDemo",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "CastingInt2Float",
+            "request": "launch",
+            "mainClass": "CastingInt2Float",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "CobaDiskon",
+            "request": "launch",
+            "mainClass": "CobaDiskon",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "ConditionalOperator",
+            "request": "launch",
+            "mainClass": "ConditionalOperator",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "ConditionalOperator2",
+            "request": "launch",
+            "mainClass": "ConditionalOperator2",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "ContohCasting",
+            "request": "launch",
+            "mainClass": "ContohCasting",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "FormatAngka",
+            "request": "launch",
+            "mainClass": "FormatAngka",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "FormatAngkaLokal",
+            "request": "launch",
+            "mainClass": "FormatAngkaLokal",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "GetInputKeyboardBufferedReader",
+            "request": "launch",
+            "mainClass": "GetInputKeyboardBufferedReader",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "GetInputKeyboardJOptionPane",
+            "request": "launch",
+            "mainClass": "GetInputKeyboardJOptionPane",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "HelloWorld",
+            "request": "launch",
+            "mainClass": "HelloWorld",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "Konstanta",
+            "request": "launch",
+            "mainClass": "Konstanta",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "LatihanArray",
+            "request": "launch",
+            "mainClass": "LatihanArray",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "LiteralChar",
+            "request": "launch",
+            "mainClass": "LiteralChar",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "NamaSaya",
+            "request": "launch",
+            "mainClass": "NamaSaya",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "OperatorString",
+            "request": "launch",
+            "mainClass": "OperatorString",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "OuputVariable",
+            "request": "launch",
+            "mainClass": "OuputVariable",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "PenjumlahanArgs",
+            "request": "launch",
+            "mainClass": "PenjumlahanArgs",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "Pernyataanif1",
+            "request": "launch",
+            "mainClass": "Pernyataanif1",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "Pernyataanif2",
+            "request": "launch",
+            "mainClass": "Pernyataanif2",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "Pernyataanifelse1",
+            "request": "launch",
+            "mainClass": "Pernyataanifelse1",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "Pernyataanifelse2",
+            "request": "launch",
+            "mainClass": "Pernyataanifelse2",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "Pernyataanifelseif",
+            "request": "launch",
+            "mainClass": "Pernyataanifelseif",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "Pernyataanswitch",
+            "request": "launch",
+            "mainClass": "Pernyataanswitch",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "RelasiDemo",
+            "request": "launch",
+            "mainClass": "RelasiDemo",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "ScannerInt",
+            "request": "launch",
+            "mainClass": "ScannerInt",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "ScannerString",
+            "request": "launch",
+            "mainClass": "ScannerString",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "TestAND",
+            "request": "launch",
+            "mainClass": "TestAND",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "TestNOT",
+            "request": "launch",
+            "mainClass": "TestNOT",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "TestOR",
+            "request": "launch",
+            "mainClass": "TestOR",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "TestXOR",
+            "request": "launch",
+            "mainClass": "TestXOR",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "UTS",
+            "request": "launch",
+            "mainClass": "UTS",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "VariableSamples",
+            "request": "launch",
+            "mainClass": "VariableSamples",
+            "projectName": "asset_2771d9e8"
+        },
+        {
+            "type": "java",
+            "name": "tugasbuku",
+            "request": "launch",
+            "mainClass": "tugasbuku",
+            "projectName": "asset_2771d9e8"
+        }
+    ]
+}
